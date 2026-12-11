@@ -4,7 +4,7 @@
 
 - **Name:** Deepika M
 - **Registration Number:** 24UG00504
-- **University:** Chanakya University
+
 
 ## Project Description
 

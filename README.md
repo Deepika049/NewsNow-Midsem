@@ -5,7 +5,6 @@
 - **Name:** Deepika M
 - **Registration Number:** 24UG00504
 
-
 ## Project Description
 
 NewsNow is a simple news website developed using PHP, HTML and MySQL. It allows users to read news articles, browse categories, search for news and manage articles through an administrator account.
@@ -54,7 +53,7 @@ The project includes `newsnow.sql`, which contains the database structure and sa
 6. Check the database connection settings in `db.php`.
 7. Open the following URL in your browser:
 
-   `http://localhost/NewsNow/`
+   `http://localhost/NewsNow/NewsNow/`
 
 ## Project Purpose
 

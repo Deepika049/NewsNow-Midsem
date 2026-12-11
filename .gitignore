@@ -1,0 +1,14 @@
+﻿# Local database credentials
+db.php
+
+# Temporary testing files
+test.php
+check-role.php
+
+# Local Git files
+.git/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
